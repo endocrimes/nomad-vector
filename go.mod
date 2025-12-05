@@ -6,7 +6,7 @@ require (
 	github.com/alecthomas/kong v0.7.1
 	github.com/cenkalti/backoff/v4 v4.2.1
 	github.com/hashicorp/nomad/api v0.0.0-20230424200848-03521f2dc78f
-	github.com/sirupsen/logrus v1.9.0
+	github.com/sirupsen/logrus v1.9.1
 	github.com/stretchr/testify v1.8.2
 	golang.org/x/sync v0.1.0
 )
